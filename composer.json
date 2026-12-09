@@ -11,11 +11,10 @@
         }
     ],
     "autoload": {
-        "psr-0": { "Kunststube\\Rison": "" },
+        "psr-4": { "Kunststube\\Rison\\": "" },
         "files": ["rison_functions.php"]
     },
     "require": {
         "php": "^8.2 || ^8.3 || ^8.4"
-    },
-    "target-dir": "Kunststube/Rison"
+    }
 }
