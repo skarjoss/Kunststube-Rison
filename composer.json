@@ -1,8 +1,8 @@
 {
-    "name": "kunststube/rison",
+    "name": "skarjoss/rison",
     "description": "A PHP encoder and decoder for Rison, the compact JSON-like data format optimized for URIs.",
     "keywords": ["rison", "encode", "decode"],
-    "homepage": "https://github.com/deceze/Kunststube-Rison",
+    "homepage": "https://github.com/skarjoss/Kunststube-Rison",
     "authors": [
         {
             "name": "David Zentgraf",
@@ -11,8 +11,8 @@
         }
     ],
     "autoload": {
-        "psr-0": { "Kunststube\\Rison": "Kunststube/Rison" },
-        "files": ["Kunststube/Rison/rison_functions.php"]
+        "psr-0": { "Kunststube\\Rison": "" },
+        "files": ["rison_functions.php"]
     },
     "require": {
         "php": "^8.2 || ^8.3 || ^8.4"
